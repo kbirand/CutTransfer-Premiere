@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="index.js" defer></script>
+</head>
+<body>
+  <div class="panel">
+
+    <div class="header">
+      <sp-heading size="S">CutTransfer</sp-heading>
+      <sp-body size="XS" class="subtitle">Conform audio cuts to video cuts</sp-body>
+    </div>
+
+    <div class="section">
+      <div class="row">
+        <sp-body size="S" class="row-grow">Tracks</sp-body>
+        <sp-action-button id="refreshBtn" quiet title="Re-read tracks from the active sequence">Refresh</sp-action-button>
+      </div>
+
+      <div class="field">
+        <sp-body size="XS" class="field-label">Video track (the cuts)</sp-body>
+        <sp-picker id="videoTrack" size="s"><sp-menu slot="options"></sp-menu></sp-picker>
+      </div>
+
+      <div class="field">
+        <sp-body size="XS" class="field-label">Source audio track (the long clip)</sp-body>
+        <sp-picker id="srcAudioTrack" size="s"><sp-menu slot="options"></sp-menu></sp-picker>
+      </div>
+
+      <div class="field">
+        <sp-body size="XS" class="field-label">Destination audio track</sp-body>
+        <sp-picker id="dstAudioTrack" size="s"><sp-menu slot="options"></sp-menu></sp-picker>
+      </div>
+    </div>
+
+    <div class="section">
+      <sp-checkbox id="muteOriginal" checked>Mute original audio clip after conform</sp-checkbox>
+      <sp-checkbox id="onlySelected">Only process selected video clips</sp-checkbox>
+      <sp-checkbox id="includeDisabled">Include disabled video clips</sp-checkbox>
+    </div>
+
+    <div class="section">
+      <sp-button id="conformBtn" variant="cta">Analyze</sp-button>
+    </div>
+
+    <div id="log" class="log"></div>
+
+  </div>
+</body>
+</html>

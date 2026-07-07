@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: transparent;
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  padding: 12px;
+  gap: 12px;
+}
+
+.header .subtitle {
+  opacity: 0.7;
+  margin-top: 2px;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.25);
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.row-grow {
+  flex-grow: 1;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.field-label {
+  opacity: 0.7;
+}
+
+.field sp-picker {
+  width: 100%;
+}
+
+#conformBtn {
+  width: 100%;
+}
+
+.log {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  overflow-y: auto;
+  max-height: 240px;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.log-line {
+  color: rgba(200, 200, 200, 0.9);
+  word-break: break-word;
+}
+
+.log-ok {
+  color: #4caf50;
+}
+
+.log-warn {
+  color: #e6a23c;
+}
+
+.log-error {
+  color: #ef5350;
+}
